@@ -1,0 +1,17 @@
+{
+    "name": null,
+    "input_variables": [
+        "length_input",
+        "paper_input",
+        "style_input"
+    ],
+    "optional_variables": [],
+    "output_parser": null,
+    "partial_variables": {},
+    "metadata": null,
+    "tags": null,
+    "template": "\nPlease summarize the research paper titled \"{paper_input}\" with:\n\nExplanation Style: {style_input}\nExplanation Length: {length_input}\n\nInclude:\n- Mathematical details (if available)\n- Code snippets where useful\n- Simple analogies\n\nIf information is not available, respond with:\n\"Insufficient information available\"\n",
+    "template_format": "f-string",
+    "validate_template": true,
+    "_type": "prompt"
+}
